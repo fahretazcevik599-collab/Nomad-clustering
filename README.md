@@ -1,7 +1,9 @@
 # Digital Nomad City Clustering
 
 Unsupervised Machine Learning · R · Web Scraping · K-Means Clustering
-A data-driven analysis that clusters global cities to identify the best destinations for digital nomads — based on purchasing power, safety, health, cost of living, and pollution indexes. Data is live-scraped from Numbeo and processed through a full ML pipeline
+
+
+A data-driven analysis that clusters global cities to identify the best destinations for digital nomads based on purchasing power, safety, health, cost of living, and pollution indexes. Data is live scraped from Numbeo and processed through a full ML pipeline
 The goal is to answer a practical question: Which cities offer the best quality of life for location-independent workers?
 Rather than relying on subjective rankings, this project scrapes standardized index data from Numbeo, applies K-Means clustering with rigorous model selection, and produces labeled city groups with interpretable profiles. A final world map visualization shows the geographic distribution of each cluster.
 
@@ -12,13 +14,14 @@ Pipeline:
 
 Dataset:
 Source: Numbeo Quality of Life Rankings 2025 — scraped live via. Uses standardized, scale-normalized index values (0–100+), enabling cross-country comparison without currency conversion issues
+
 variables and descriptions:
-Purchasing_Power: Relative buying power vs. a base city (NY = 100)
+Purchasing_Power: Relative buying power vs. a base city
 Safety: Perceived crime safety index
 Health: Perceived healthcare quality
 Living_Cost: Cost of consumer goods and services
 Pollution: Perceived air/water quality
-**/Variables are crowdsourced, weighted, and normalized by Numbeo
+**Variables are crowdsourced, weighted, and normalized by Numbeo
 
 
 Three scenarios were tested by adding one variable to the base model (purchasing power, safety, health, cost of living):
@@ -39,3 +42,4 @@ install.packages(c("rvest", "ggplot2", "corrplot", "factoextra",
 source("NNomad-project.R")
 
 Note: the script scrapes live data from Numbeo. Results may differ slightly if rankings have been updated since this analysis.
+Note: All project workflow can be analyze through comment lines in the code files
